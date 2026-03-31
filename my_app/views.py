@@ -1,4 +1,4 @@
-from django.shortcuts import render,
+from django.shortcuts import render
 from my_app.forms import std_form
 from my_app.models import std
 def details(a):
